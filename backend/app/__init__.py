@@ -1,0 +1,2 @@
+"""Meeting minutes backend package."""
+

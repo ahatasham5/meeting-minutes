@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.deps-installed
+*.tsbuildinfo
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Local tooling
+.DS_Store
+Thumbs.db
